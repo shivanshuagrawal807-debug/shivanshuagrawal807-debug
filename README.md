@@ -32,7 +32,7 @@
 
 ### 🛒 [Amazon Clone](https://github.com/shivanshuagrawal807-debug/Amazon-Clone)
 A responsive frontend clone of the Amazon website built with HTML, CSS and JavaScript.
-🔗 [Live Demo](https://shivanshuagrawal807-debug.github.io/Amazon_Clone/)
+🔗 [Live Demo](https://github.com/shivanshuagrawal807-debug/Amazon-Clone.git)
 
 *More projects coming soon...*
 
